@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>松本まなみ 公式サイト（デザイン案）</title>
-<meta name="claude:search" content="明石市議会議員選挙の予定候補者の個人ホームページ（デザイン案）。プロフィール、想い、政策、活動日程、後援会入会フォームを1ページにまとめたランディングページ。ストロベリーピンクと丸ゴシックのやわらかい配色。政治家の個人LP、後援会サイトの雛形としても使える。">
+<title>松本まなみ 公式サイト</title>
+<meta name="claude:search" content="明石市議会議員選挙の予定候補者の個人ホームページ。プロフィール、想い、政策、活動日程、後援会入会フォームを1ページにまとめたランディングページ。ストロベリーピンクと丸ゴシックのやわらかい配色。政治家の個人LP、後援会サイトの雛形としても使える。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -115,7 +115,6 @@ header nav a:hover{color:var(--pink)}
 司会、YouTubeのナレーター、ゲスト出演など、声の仕事も継続
 </td></tr>
 <tr><th>相談活動</th><td>児童心理学で学んだことを生かし、子どもの目に見えない障害や不登校、いじめに関する個別相談に応じている</td></tr>
-<tr><th>趣味・好きなもの</th><td><span class="todo">要ヒアリング</span></td></tr>
 </table>
 </div></div>
 </div></section>
@@ -128,7 +127,7 @@ header nav a:hover{color:var(--pink)}
 @media(max-width:720px){.ep{grid-template-columns:1fr}}
 </style>
 <section id="thoughts"><div class="wrap">
-<span class="en">MY STORY</span><h2>市政に挑戦する理由</h2><p class="lead">ビラの内容をもとにした下書きです。<span class="todo">本人の言葉に差し替え</span></p>
+<span class="en">MY STORY</span><h2>市政に挑戦する理由</h2><p class="lead">不登校、子育て、介護――暮らしの中で感じてきたことが、市政に挑戦する原点です。</p>
 <div class="ep">
 <div class="card"><span class="tag">EP 01</span><h3>わが子の不登校をきっかけに</h3><p>自身の子どもが不登校を経験したことをきっかけに、児童心理学を学びました。学んだことを生かし、子どもの目に見えない障害や不登校、いじめに関する個別相談に応じています。</p></div>
 <div class="card"><span class="tag">EP 02</span><h3>働き、悩みながらの子育て・介護</h3><p>働きながら、悩みながら、子育てと介護を経験してきました。デジタルが身近になった今、見落とされがちな背景にも目を向け、保護者や子ども一人ひとりの状況に合わせた対応を一緒に考えたいと思っています。</p></div>
@@ -162,24 +161,12 @@ header nav a:hover{color:var(--pink)}
 </style>
 <section id="schedule"><div class="wrap">
 <span class="en">ACTIVITY</span><h2>活動の様子</h2><p class="lead">街頭での訴えや、地域での活動をお届けします。</p>
-<div class="act"><div class="photo"><span class="todo">写真</span><br>活動写真</div><div class="photo"><span class="todo">写真</span><br>活動写真</div><div class="photo"><span class="todo">写真</span><br>活動写真</div></div>
 <p style="margin-top:20px"><a class="btn ghost" href="https://x.com/manamimatsfy">Xで最新の活動を見る</a></p>
 
 <h2 style="margin-top:56px">街頭演説・活動の日程</h2>
-<p class="lead">日程は、スプレッドシートを更新するとこのページに自動で反映される想定です（下はサンプル表示）。</p>
+<p class="lead">街頭演説や活動報告会の日程は、決まり次第こちらに掲載します。最新情報はXでもお知らせします。</p>
 <ul class="sch" id="sch"></ul>
 <p style="color:var(--mute);font-size:13px">選挙日程：告示 2027年4月18日／投開票 2027年4月25日</p>
-</div></section>
-
-<style>
-#insta{background:#fff}
-.ig{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
-.ig div{aspect-ratio:1;background:var(--pink-l);border-radius:16px;display:grid;place-items:center;font-size:12px;color:var(--pink-d)}
-</style>
-<section id="insta"><div class="wrap">
-<span class="en">INSTAGRAM</span><h2>最新の投稿</h2><p class="lead">本番ではInstagramの最新投稿が自動で並びます（Beholdで連携予定・今は枠のみ）。</p>
-<div class="ig"><div>投稿1</div><div>投稿2</div><div>投稿3</div><div>投稿4</div></div>
-<p style="margin-top:20px"><a class="btn ghost" href="https://www.instagram.com/strawberry.manami/">Instagramを見る</a></p>
 </div></section>
 
 <style>
@@ -203,17 +190,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--pink)}
 </style>
 <section id="join"><div class="wrap" style="max-width:680px">
 <span class="en">JOIN US</span><h2>後援会入会・ボランティアのお申し込み</h2><p class="lead">一緒に明石をよくしていきませんか。ご意見・ご相談もこちらから。</p>
-<form class="card" id="f">
-<label>ご用件<select id="kind"><option>後援会に入会したい</option><option>ボランティアに参加したい</option><option>お問い合わせ</option></select></label>
-<div class="row"><label>お名前<input id="name" required></label><label>ふりがな<input id="kana" required></label></div>
-<div class="row"><label>メールアドレス<input id="mail" type="email" required></label><label>電話番号<input id="tel" type="tel"></label></div>
-<label>お住まいの市区町村<input id="city" placeholder="例：明石市"></label>
-<label>ご意見・メッセージ<textarea id="msg" rows="4"></textarea></label>
-<label class="chk"><input id="agree" type="checkbox" required> <span>下記のプライバシーポリシーに同意します</span></label>
-<button class="btn" type="submit">送信する</button>
-<div class="ok" id="ok">デザイン案のため、まだ送信されません。本番ではスプレッドシートに回答が集まります。</div>
-</form>
-<p style="text-align:center;margin-top:24px">LINEやメール（manami43@icloud.com）でもお気軽に。<br><a class="btn ghost" href="https://lin.ee/TfWw2CS">LINEで問い合わせる</a></p>
+<div class="card" style="text-align:center"><p style="margin-top:0">後援会へのご入会・ボランティア参加・ご意見は、LINEまたはメールでお気軽にご連絡ください。</p><p><a class="btn" href="https://lin.ee/TfWw2CS">LINEで連絡する</a></p><p style="margin-bottom:0">メール：<a href="mailto:manami43@icloud.com">manami43@icloud.com</a></p></div>
 </div></section>
 
 <style>
@@ -225,20 +202,19 @@ footer small{opacity:.8}
 </style>
 <section id="privacy"><div class="wrap">
 <h2 style="font-size:20px">プライバシーポリシー</h2>
-<h3>1. 取得する情報</h3><p>お名前、ふりがな、メールアドレス、電話番号、お住まいの市区町村、ご意見など、フォームにご入力いただいた情報。</p>
+<h3>1. 取得する情報</h3><p>LINE・メール等でお寄せいただいたお名前、連絡先、ご意見などの情報。</p>
 <h3>2. 利用目的</h3><p>後援会・ボランティアのご案内、お問い合わせへの対応、活動のご報告のため。</p>
-<h3>3. 第三者提供・安全管理・開示請求など</h3><p><span class="todo">要確認</span>森田さんLPの8項目の形式で、本番までに整えます。</p>
+<h3>3. 第三者提供・管理</h3><p>ご本人の同意がある場合や法令に基づく場合を除き、第三者に提供しません。取得した情報は適切に管理します。</p><h3>4. 開示・訂正・削除のご請求</h3><p>ご自身の情報の開示・訂正・削除をご希望の場合は、下記の連絡先までお申し出ください。</p>
 </div></section>
 
 <footer>
 <p style="margin:0 0 6px"><b>松本まなみ後援会</b></p><p style="margin:0 0 6px">〒674-0053 明石市大久保町松陰1082<br>TEL 090-6979-0304　E-mail manami43@icloud.com</p>
-<small>© 松本まなみ　／　このページはデザイン案です</small>
+<small>© 松本まなみ</small>
 </footer>
 
 <script>
-var rows=[["2027年●月●日（●）","●●駅前","街頭演説"],["2027年●月●日（●）","●●公園","活動報告会"]];
+var rows=[];
 document.getElementById('sch').innerHTML=rows.map(function(r){return '<li><time>'+r[0]+'</time><span>'+r[1]+'　'+r[2]+'</span></li>'}).join('');
-document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block'});
 </script>
 </body>
 </html>
